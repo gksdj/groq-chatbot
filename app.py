@@ -87,4 +87,3 @@ if prompt := st.chat_input("무엇이든 물어보세요! (이미지도 만들�
         message_placeholder.markdown(ai_reply)
 
     st.session_state.messages.append({"role": "assistant", "content": ai_reply})
-    
